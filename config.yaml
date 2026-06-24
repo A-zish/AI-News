@@ -1,0 +1,109 @@
+rss_feeds:
+  - name: "TechCrunch AI"
+    url: "https://techcrunch.com/category/artificial-intelligence/feed/"
+  - name: "The Verge AI"
+    url: "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"
+  - name: "Ars Technica AI"
+    url: "https://feeds.arstechnica.com/arstechnica/technology-lab"
+  - name: "Wired AI"
+    url: "https://www.wired.com/feed/tag/ai/latest/rss"
+  - name: "VentureBeat AI"
+    url: "https://venturebeat.com/feed/"
+  - name: "MIT Technology Review AI"
+    url: "https://www.technologyreview.com/topic/artificial-intelligence/feed/"
+  - name: "Anthropic News"
+    url: "https://www.anthropic.com/news/rss.xml"
+  - name: "OpenAI Blog"
+    url: "https://openai.com/news/rss.xml"
+  - name: "Google DeepMind Blog"
+    url: "https://deepmind.google/blog/rss.xml"
+  - name: "Meta AI Research"
+    url: "https://research.facebook.com/feed/"
+  - name: "Hugging Face Blog"
+    url: "https://huggingface.co/blog/feed.xml"
+  - name: "Mistral News"
+    url: "https://mistral.ai/news/feed.xml"
+  - name: "Import AI (Substack)"
+    url: "https://importai.substack.com/feed"
+  - name: "Ben's Bites (Substack)"
+    url: "https://bensbites.co/rss"
+  - name: "The Batch (DeepLearning.AI)"
+    url: "https://www.deeplearning.ai/the-batch/rss.xml"
+  - name: "Last Week in AI"
+    url: "https://lastweekin.ai/feed"
+  - name: "Interconnects (AI Research)"
+    url: "https://www.interconnects.ai/feed"
+
+arxiv:
+  categories:
+    - "cs.AI"
+    - "cs.LG"
+  max_results: 20
+  lookback_hours: 24
+
+hacker_news:
+  queries:
+    - "AI"
+    - "LLM"
+    - "machine learning"
+    - "artificial intelligence"
+    - "agent"
+  min_score: 50
+  lookback_hours: 24
+
+reddit:
+  subreddits:
+    - "LocalLLaMA"
+    - "MachineLearning"
+  lookback_hours: 24
+
+youtube:
+  channel_ids:
+    - "UCbmNph6atAoGfqLoCL_duAg"  # Yannic Kilcher
+    - "UCWX9jq_jMJX3E7sA-OnUBrA"  # Two Minute Papers
+    - "UCZHmQk67mSJgfCCTn7xBfew"  # Andrej Karpathy
+    - "UCnUYZLuoy1rq1aVMwx4aTzw"  # Google DeepMind
+    - "UCLv7Ek1XGmA36QRIRFIBaGg"  # AI Explained
+  lookback_hours: 24
+  max_results: 10
+
+tavily:
+  queries:
+    - "latest AI breakthroughs today"
+    - "new large language model releases"
+    - "AI research papers this week"
+  max_results_per_query: 3
+
+ranking:
+  top_n: 20
+  section_limits:
+    news: 8
+    research: 5
+    community: 5
+    video: 4
+
+ai_keywords:
+  - "ai"
+  - "llm"
+  - "gpt"
+  - "claude"
+  - "gemini"
+  - "mistral"
+  - "llama"
+  - "model"
+  - "neural"
+  - "machine learning"
+  - "deep learning"
+  - "transformer"
+  - "agent"
+  - "openai"
+  - "anthropic"
+  - "deepmind"
+  - "diffusion"
+  - "multimodal"
+  - "benchmark"
+  - "fine-tuning"
+  - "inference"
+  - "reasoning"
+  - "rag"
+  - "embeddings"
