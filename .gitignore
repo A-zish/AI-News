@@ -1,5 +1,7 @@
 .env
+digest.log
 digest_preview.html
+.claude/
 __pycache__/
 *.pyc
 *.pyo
