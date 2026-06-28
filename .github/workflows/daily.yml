@@ -45,3 +45,4 @@ jobs:
           name: digest-preview-${{ github.run_number }}
           path: digest_preview.html
           retention-days: 7
+# registered via API
